@@ -1,0 +1,26 @@
+[package]
+name = "prlens"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+clap = { version = "4.5.23", features = ["derive"] }
+fastrand = "2.3.0"
+globset = "0.4.15"
+libc = "0.2.169"
+reqwest = { version = "0.12.9", default-features = false, features = ["blocking", "charset", "http2", "json", "rustls-tls"] }
+serde = { version = "1.0.215", features = ["derive"] }
+serde_json = "1.0.133"
+tempfile = "3.14.0"
+thiserror = "2.0.4"
+time = { version = "0.3.36", features = ["formatting"] }
+toml = "0.8.19"
+tracing = "0.1.41"
+tracing-subscriber = { version = "0.3.19", features = ["env-filter"] }
+url = "2.5.4"
+wait-timeout = "0.2.1"
+
+[dev-dependencies]
+assert_cmd = "2.0.16"
+indoc = "2.0.5"
+predicates = "3.1.2"
